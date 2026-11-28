@@ -1,4 +1,4 @@
-# Group06_Malevis_ICE478 — Malware Image Classification using Custom CNN + CBAM Attention
+# Group06_Malevis_ICE478 — Malevis using Custom CNN + CBAM Attention
 
 * **Course:** ICE478 — Machine Learning (Section 01), East West University
 * **Submitted To:** Dr. Raihan Ul Islam, Associate Professor, Department of CSE
