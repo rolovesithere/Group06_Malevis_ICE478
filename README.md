@@ -3,7 +3,7 @@
 * **Course:** ICE478 - Machine Learning (Section 01), East West University
 * **Instructor:** Dr. Raihan Ul Islam
 * **Group:** 06 (Tasnim Ehsan Aurin `2022-3-50-019`, Rokya Bilkis `2023-1-50-012`, Kaniz Fatima `2023-1-50-014`)
-* **Dataset:** MaleVis 
+* **Dataset:** Malevis 
 * **Track:** Track 3 - Custom CNN + Attention (CBAM)
 
 ## How to Run
