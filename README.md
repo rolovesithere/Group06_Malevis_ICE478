@@ -1,7 +1,7 @@
 # Group06_Malevis_CSE475 — Malware Image Classification using Custom CNN + CBAM Attention
 
 * **Group:** 06 ([Member 1 Name - ID], [Member 2 Name - ID], [Member 3 Name - ID])
-* **Course:** CSE475 — Machine Learning
+* **Course:** ICE478 — Machine Learning
 * **Dataset:** MaleVis (Malware Vision — 26 classes: 25 malware families + 1 benign `Other` class)
 * **Track:** Track 3 — Custom CNN + Attention (Convolutional Block Attention Module — CBAM)
 
