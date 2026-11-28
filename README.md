@@ -67,8 +67,6 @@ print(f"Predicted Family: {label_map[pred_id]} ({probs[0, pred_id]*100:.2f}%)")
 | Custom CNN + CBAM (Task 2 Initial) | 89.86% | 91.32% | 91.52% | 91.19% | 90.04% | 312,556 | 3.70 | 4.97 |
 | **Custom CNN + CBAM (Task 3 Final)** | **95.15%** | **95.95%** | **96.08%** | **95.95%** | **95.22%** | **312,556** | **3.70** | **9.53** |
 
-*(Note: On the locked 2,041-image test set, `Task3_FinalModel` correctly classified **1,942 / 2,041** samples with only 99 errors, improving Macro-F1 by **+4.76 pp** over Task 2's initial CBAM model and **+5.45 pp** over frozen ResNet50 while using **76× fewer parameters**.)*
-
 ### B. 5-Fold Stratified Cross-Validation & Statistical Significance (11,560 Dev Images)
 Evaluated across identical 5 stratified folds on the combined development set (`9,520 train + 2,040 val = 11,560` images; `2,041` test set untouched):
 
