@@ -6,10 +6,6 @@
 * **Dataset:** MaleVis (14,226 raw RGB images; 13,601 unique after SHA-256 pixel deduplication; 26 classes)
 * **Track:** Track 3 - Custom CNN + Attention (CBAM)
 
-## Data Split (Leakage-Free, SEED=42)
-* **Train:** 9,520 (70%) | **Validation:** 2,040 (15%) | **Test:** 2,041 (15%)
-* Zero filepath or pixel-hash overlap across splits. Class imbalance handled via balanced training weights.
-
 ## How to Run
 1. Open any notebook in `code/task1/`, `code/task2/`, or `code/task3/` in **Google Colab** with a **T4 GPU**.
 2. Set `KAGGLE_KEY` in Colab Secrets to download `sohamkumar1703/malevis-dataset` and run all cells.
