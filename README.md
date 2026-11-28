@@ -13,8 +13,6 @@
 
 ## Results
 
-### Hold-Out Test Set (2,041 Images)
-
 | Model | Accuracy | Macro-F1 | Weighted-F1 | Params |
 | :--- | :---: | :---: | :---: | :---: |
 | Simple CNN (Task 2 Baseline) | 80.21% | 82.32% | 83.00% | 308,218 |
@@ -23,12 +21,3 @@
 | ResNet50 (Best Baseline) | 89.17% | 90.50% | 89.44% | 23,853,338 |
 | Custom CNN + CBAM (Task 2) | 89.86% | 91.19% | 90.04% | 312,556 |
 | **Custom CNN + CBAM (Task 3 Final)** | **95.15%** | **95.95%** | **95.22%** | **312,556** |
-
-### 5-Fold Cross-Validation & Ablations
-* **5-Fold CV Macro-F1 (11,560 Dev Images):** Custom CNN + CBAM achieved **94.45% ± 0.60%** vs. ResNet50 **92.11% ± 0.64%** (Wilcoxon `W = 0.0`, `p = 0.0625`, winning 5/5 folds).
-* **Ablation Findings (Val Macro-F1):** Full CBAM (**90.07%**) > Channel-Only (**89.60%**) > Spatial-Only (**89.08%**) > No Attention (**87.77%**). Disabling spatial/contrast augmentation (`augmentation_off`) improved validation Macro-F1 to **94.83%**.
-* **Explainability:** Verified discriminative byte-texture regions using Grad-CAM and LIME.
-    ├── task1/
-    ├── task2/
-    └── task3/
-```
