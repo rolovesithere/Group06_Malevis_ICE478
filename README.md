@@ -28,17 +28,6 @@
 * **5-Fold CV Macro-F1 (11,560 Dev Images):** Custom CNN + CBAM achieved **94.45% ± 0.60%** vs. ResNet50 **92.11% ± 0.64%** (Wilcoxon `W = 0.0`, `p = 0.0625`, winning 5/5 folds).
 * **Ablation Findings (Val Macro-F1):** Full CBAM (**90.07%**) > Channel-Only (**89.60%**) > Spatial-Only (**89.08%**) > No Attention (**87.77%**). Disabling spatial/contrast augmentation (`augmentation_off`) improved validation Macro-F1 to **94.83%**.
 * **Explainability:** Verified discriminative byte-texture regions using Grad-CAM and LIME.
-
-## Repository Structure
-```text
-Group06_Malevis_ICE478/
-├── README.md
-├── code/          # task1/, task2/, task3/ notebooks
-├── models/        # Group06_Malevis_best.keras, label_map.json
-├── related_work/  # 5-paper summary PDF + papers/
-└── report/        # task1/, task2/, task3/ PDF reports
-```
-
     ├── task1/
     ├── task2/
     └── task3/
