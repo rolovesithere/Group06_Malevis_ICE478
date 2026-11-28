@@ -1,6 +1,6 @@
-# Group06_Malevis_ICE478 — Malevis using Custom CNN + CBAM Attention
+# Group06_Malevis_ICE478 - Malevis using Custom CNN + CBAM Attention
 
-* **Course:** ICE478 — Machine Learning (Section 01), East West University
+* **Course:** ICE478 - Machine Learning (Section 01), East West University
 * **Submitted To:** Dr. Raihan Ul Islam, Associate Professor, Department of CSE
 * **Group:** 06
   * **Tasnim Ehsan Aurin** (2022-3-50-019)
